@@ -13,7 +13,7 @@ La persona debe seleccional la hubicacion, tiene nos modos:
 * **Modo manual:** La persona debe buscar la hubicación en un mapa
 
 ### Seleccionar destinatario
-La persona debe seleccionar un destinatario, puede ser uno de sus contactos, o usar el mail de la persona, si el destinatario no tiene la aplicación, se le enviará un mail o un sms con el link para que se la instale.
+La persona debe seleccionar un destinatario, puede ser uno de sus contactos, se usará el telefono o el mail que aparezca en la cuenta, si el destinatario no tiene la aplicación, se le enviará un mail o un sms con el link para que se la instale.
 
 ## Envio del presente
 Una vez que la persona envia el presente, automaticamente le llega al destinatario una notificación.
@@ -24,3 +24,6 @@ Cuando el destinatario abre la app, le muestra los modos RA o mapa para ver la h
 ## Tiempo de vida del presente
 La persona tiene que especificar cuanto dura el presente, se eligirá de una lista de opciones.
 Si la persona quiere que dure mas tiempo puede pagar para que dure mas, o incluso pagar para que no venza
+
+## Registrarse
+La aplicación se registra con tu Account, si es un celu se registra con el numero de telefono, si no, con el mail.
